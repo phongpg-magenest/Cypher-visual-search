@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+Pillow
+numpy
+torch
+transformers
+qdrant-client
+fastapi
+uvicorn[standard]
+python-multipart
